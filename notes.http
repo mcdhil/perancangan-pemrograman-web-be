@@ -1,0 +1,17 @@
+### 1. Ambil semua catatan
+GET http://localhost:3001/notes
+
+### 2. Tambah catatan
+POST http://localhost:3001/notes
+Content-Type: application/json
+
+{ "title": "Catatan pertama 103022400042", "category": "tugas" }
+
+### 3. Tambah catatan tidak valid
+POST http://localhost:3001/notes
+Content-Type: application/json
+
+{ "title": "", "foo": 1 }
+
+### 4. Catatan yang tidak ada
+GET http://localhost:3001/notes/103022400042
